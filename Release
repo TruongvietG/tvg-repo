@@ -1,0 +1,13 @@
+Origin: TvG Repo
+Label: TvG Repo
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm64e
+Components: main
+Description: TvG Repo for RootHide
+Date: Wed, 30 Dec 2026 07:34:24 GMT
+SHA256:
+ b9eb09b51af007136784e6ec657a788ae86d916b5e1cb23379209d479163327e 416 Packages
+ 5c6de8e2bcab8da7773f2f0ade1bcd3f687993b4ee734db9aac3c6e8d9e38d97 314 Packages.gz
+ 3907fa71ba9b4ccfe4c20d0c79cd9f88ef1e79efa56d2a9ce92119219f9d7480 358 Packages.bz2
