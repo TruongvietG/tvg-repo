@@ -1,12 +1,12 @@
 Package: com.codex.faceidhistory
 Name: FaceID History
-Version: 0.1.1
+Version: 0.1.2
 Architecture: iphoneos-arm64e
 Description: Local lock-screen snapshots after failed Face ID scans on iOS 16.0.3.
 Maintainer: Codex
 Section: Tweaks
 Depends: firmware (>= 16.0.3), preferenceloader
-Filename: ./debs/FaceIDHistory_0.1.1_RootHide_iphoneos-arm64e.deb
-Size: 23806
-SHA256: 234786371a3e451a275f657ef3240b508a04642789479b6a41c21d75ffe587ef
+Filename: ./debs/FaceIDHistory_0.1.2_RootHide_iphoneos-arm64e.deb
+Size: 24872
+SHA256: 86cf2186515709db8412c0fbf3aac3621a474c4a0b7fd49ba2b98ec42253aac7
 
