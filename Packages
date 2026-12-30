@@ -1,12 +1,12 @@
 Package: com.codex.faceidhistory
 Name: IDX
-Version: 0.1.6
+Version: 0.1.7
 Architecture: iphoneos-arm64e
-Description: Bản thử có trạng thái chẩn đoán lưu ảnh trên RootHide iOS 16.0.3. Có nguy cơ Safe Mode. Chụp màn hình khóa khi Face ID thất bại. Sau Respring cần tắt rồi bật lại trong Cài đặt.
+Description: Bản thử sửa bước nhận kết quả Face ID trên RootHide iOS 16.0.3. Có nguy cơ Safe Mode. Chụp màn hình khóa khi Face ID thất bại. Sau Respring cần tắt rồi bật lại trong Cài đặt.
 Maintainer: Codex
 Section: Tweaks
 Depends: firmware (>= 16.0.3), preferenceloader
-Filename: ./debs/IDX_0.1.6_RootHide_iphoneos-arm64e.deb
-Size: 28116
-SHA256: d2c183d0eb2b69ca4c14a0e79c6be1965e69893ceb17229e685f73b46dabe2cd
+Filename: ./debs/IDX_0.1.7_RootHide_iphoneos-arm64e.deb
+Size: 28880
+SHA256: 89348d377a5e370cafa05bcf7a49947d02bb1b8edd71f60f79fdc8ac2f65f157
 
