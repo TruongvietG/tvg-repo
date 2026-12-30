@@ -1,12 +1,12 @@
 Package: com.codex.faceidhistory
 Name: FaceID History
-Version: 0.1.2
+Version: 0.1.3
 Architecture: iphoneos-arm64e
-Description: Local lock-screen snapshots after failed Face ID scans on iOS 16.0.3.
+Description: Bản thử RootHide iOS 16.0.3. Có nguy cơ Safe Mode. Chụp màn hình khóa khi Face ID thất bại. Sau Respring cần tắt rồi bật lại trong Cài đặt.
 Maintainer: Codex
 Section: Tweaks
 Depends: firmware (>= 16.0.3), preferenceloader
-Filename: ./debs/FaceIDHistory_0.1.2_RootHide_iphoneos-arm64e.deb
-Size: 24872
-SHA256: 86cf2186515709db8412c0fbf3aac3621a474c4a0b7fd49ba2b98ec42253aac7
+Filename: ./debs/FaceIDHistory_0.1.3_RootHide_iphoneos-arm64e.deb
+Size: 24870
+SHA256: 355c140192be75e9bae3f46ffdbe1f288fed301243528486d4356e6eea6faa2b
 
