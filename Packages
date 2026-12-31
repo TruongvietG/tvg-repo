@@ -64,14 +64,14 @@ SHA256: 717a9e2acd3ba86997fe4d995671440da892be1a3bbf8b4fabc920d478581131
 
 Package: vn.tvg.lichnhe
 Name: Lịch Nhẹ
-Version: 0.2.0
+Version: 0.2.1
 Architecture: iphoneos-arm64e
-Section: Tweaks
+Section: Utilities
 Maintainer: TvG
-Depends: firmware (>= 16.0.3), firmware (<< 16.1)
-Installed-Size: 88
-Description: Midnight Chrome. Lịch tháng cố định trên trang Hôm nay. Cần Respring.
-Filename: ./debs/LichNhe_0.2.0_Chrome_RootHide_iphoneos-arm64e.deb
-Size: 14288
-SHA256: 0e4a41ebfe7cfd046c429f93eb4f8541bb192e5fdf81951111a70c1470d04236
+Depends: firmware (>= 16.0.3), firmware (<< 17.0), uikittools
+Installed-Size: 187
+Description: Midnight Chrome. Respring, mở Lịch Nhẹ một lần rồi vào trang Hôm nay → Sửa → Tùy chỉnh → thêm Lịch Nhẹ. Bấm mũi tên để mở rộng.
+Filename: ./debs/LichNhe_0.2.1_RootHide_iphoneos-arm64e.deb
+Size: 40886
+SHA256: 47581ec90f044f20da80abcdebc73718455d4b966078352d4e751e9ab6090e5c
 
