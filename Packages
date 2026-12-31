@@ -111,13 +111,13 @@ SHA256: ae3bec6266e533c258b243a39971766ef49963ff6f346e845eb0bbe51a2fd089
 
 Package: com.codex.tvgcc
 Name: TvG Control Center - Silver Blue
-Version: 0.1.0
+Version: 0.2.0
 Architecture: iphoneos-arm64e
-Description: Maybach Silver Blue 06. Experimental SpringBoard overlay for RootHide iOS 16.0.3. Tap car for stock CC.
+Description: Native Control Center style for RootHide iOS 16.0.3. Removes 0.1.0 panel. Experimental. Respring after upgrade.
 Maintainer: Codex
 Section: Tweaks
 Depends: firmware (>= 16.0.3), firmware (<< 16.0.4)
-Filename: ./debs/TvGCC_0.1.0_RootHide_iphoneos-arm64e.deb
-Size: 3156788
-SHA256: ec5eaf9cb715e7f3c8655538f74240e5ad3916e4fc7062aa558d6896e17b824d
+Filename: ./debs/TvGCC_0.2.0_RootHide_iphoneos-arm64e.deb
+Size: 1161984
+SHA256: 1dd39249e24d7d764d043839b7341191ea36c73709096744fd16e8f9d9d999c7
 
