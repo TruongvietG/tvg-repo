@@ -64,14 +64,14 @@ SHA256: 717a9e2acd3ba86997fe4d995671440da892be1a3bbf8b4fabc920d478581131
 
 Package: vn.tvg.lichnhe
 Name: Lịch Nhẹ
-Version: 0.2.1
+Version: 0.2.2
 Architecture: iphoneos-arm64e
 Section: Utilities
 Maintainer: TvG
-Depends: firmware (>= 16.0.3), firmware (<< 17.0), uikittools
-Installed-Size: 187
-Description: Midnight Chrome. Respring, mở Lịch Nhẹ một lần rồi vào trang Hôm nay → Sửa → Tùy chỉnh → thêm Lịch Nhẹ. Bấm mũi tên để mở rộng.
-Filename: ./debs/LichNhe_0.2.1_RootHide_iphoneos-arm64e.deb
-Size: 40886
-SHA256: 47581ec90f044f20da80abcdebc73718455d4b966078352d4e751e9ab6090e5c
+Depends: firmware (>= 16.0.3), firmware (<< 17.0), uikittools, mobilesubstrate
+Installed-Size: 257
+Description: Bản thử Midnight Chrome. Tự mở rộng và ẩn thanh tiêu đề riêng của widget Lịch Nhẹ. Respring sau khi nâng cấp. Nếu gặp Safe Mode, gỡ Lịch Nhẹ.
+Filename: ./debs/LichNhe_0.2.2_RootHide_iphoneos-arm64e.deb
+Size: 50012
+SHA256: 828382f860418c4ff36c11b8f35068b4ea2a28d15e191c4229eb8ff7af36bdac
 
