@@ -12,13 +12,13 @@ SHA256: 5d50bcabfac6fc5a670604d9cd60d8c9a1f806d2e75ef1ca8393ea586fcf598a
 
 Package: com.codex.vaultx
 Name: VaultX
-Version: 0.1.2
+Version: 0.1.3
 Architecture: iphoneos-arm64e
-Description: Sửa cách nạp trong Ảnh trên RootHide iOS 16.0.3. Đóng và mở lại Ảnh. Chạm 3 lần vào tiêu đề Album hoặc giữ tab Album 1 giây.
+Description: Giữ tab Album 3 giây để mở VaultX. Chọn thư mục riêng trong Tệp → Trên iPhone để lưu kho mã hóa. Đóng và mở lại Ảnh sau cập nhật.
 Maintainer: Codex
 Section: Tweaks
 Depends: firmware (>= 16.0.3), firmware (<< 16.1)
-Filename: ./debs/VaultX_0.1.2_RootHide_iphoneos-arm64e.deb
-Size: 76172
-SHA256: 6315a5a6114d0c275dd2bbf6b49cfb310d510a80e615db75711076038174f78a
+Filename: ./debs/VaultX_0.1.3_RootHide_iphoneos-arm64e.deb
+Size: 80052
+SHA256: 2f9e7f74b546dc8513fab21d508af82646787e230e929b047793241f69fd8729
 
