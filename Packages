@@ -125,13 +125,13 @@ SHA256: 004b31cc74cc869f633ee5c7b34557f73c56198784260cc01c02df711eff4f97
 
 Package: com.truongvietg.dualsimchrome
 Name: TvG Dual SIM Chrome
-Version: 0.2.3
+Version: 0.2.4
 Architecture: iphoneos-arm64e
 Section: Tweaks
 Maintainer: TruongvietG <local@localhost>
 Depends: firmware (>= 16.0.3), firmware (<< 16.0.4)
-Description: GT Sport cho hai SIM và Wi-Fi trên màn hình chính, màn hình khóa và CC. Căn hai hàng theo SIM dưới, giảm nháy khi đóng mở CC. Giữ pin Maybach. Không kèm theme. Bản thử RootHide iOS 16.0.3. Cập nhật rồi Respring. Nếu gặp Safe Mode, gỡ riêng TvG Dual SIM Chrome.
-Filename: ./debs/TvGDualChrome_0.2.3_RootHide_iphoneos-arm64e.deb
-Size: 119004
-SHA256: cdc8aec7e698871e8a8c3f18a4a5df2f58f046b6cca2b1436c6532fe67296e25
+Description: GT Sport cho hai SIM và Wi-Fi. Nhận diện riêng từng thanh trạng thái khi mở ứng dụng. Giữ bố cục CC và pin Maybach. Không kèm theme. Bản thử RootHide iOS 16.0.3. Cập nhật rồi Respring. Nếu gặp Safe Mode, gỡ riêng TvG Dual SIM Chrome.
+Filename: ./debs/TvGDualChrome_0.2.4_RootHide_iphoneos-arm64e.deb
+Size: 120214
+SHA256: 6a191477df798924490002176ab85091c248c010490ddc5ad7e677dc9d173a0e
 
