@@ -78,21 +78,22 @@ SHA256: 9e403adfb54b7b84844d6effab08045742f1c2a1d96e07ba9124f5a633ec13dd
 
 Package: vn.tvg.baloo10.snowboard
 Name: TVG Baloo 10 (SnowBoard)
-Version: 1.0.2
+Version: 1.0.3
 Architecture: iphoneos-arm64e
 Section: Fonts
 Priority: optional
 Maintainer: TruongvietG <local@localhost>
 Depends: firmware (>= 16.0), firmware (<< 17.0)
 Suggests: com.spark.snowboard, com.spark.snowboard.fonts
-Installed-Size: 366
-Description: Mẫu 10 tiếng Việt cho SnowBoard trên iOS 16 Dopamine RootHide.
+Installed-Size: 3657
+Description: Mẫu 10 tiếng Việt và mẫu 14 tiếng Nhật cho SnowBoard trên iOS 16 Dopamine RootHide.
  Cần SnowBoard và SnowBoard Fonts Extension. Chọn Fonts → TVG Baloo 10.
- Cỡ chữ 112% so với bản 1.0.1. Giữ thang 2048 UPM. Chưa thử trên iPhone.
- Dựa trên Baloo 2 của Ek Type (SIL OFL 1.1).
-Filename: ./debs/TVG-Baloo-10-SnowBoard_1.0.2_iphoneos-arm64e.deb
-Size: 172532
-SHA256: b546289c8ba3c4d7b36227b677c7b20b42f288d923d55b244fe4c49171e9818e
+ Việt 112%, Nhật 100%. Chữ ngoài bộ font dùng font dự phòng nếu có.
+ Chưa thử trên thiết bị. Một số ứng dụng có thể dùng font riêng.
+ Dựa trên Baloo 2 và Sawarabi Mincho (SIL OFL 1.1).
+Filename: ./debs/TVG-Baloo-10-SnowBoard_1.0.3_iphoneos-arm64e.deb
+Size: 2102038
+SHA256: 84252be92c1f3feda009b8100d275a7cad1a0aa5f51ebe6f7d640c3b20f4510c
 
 Package: com.truongvietg.atlanticchrome
 Name: TvG 06 Atlantic Chrome (Beta)
