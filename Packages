@@ -123,13 +123,13 @@ SHA256: d40b41de1e431ceb77e2a988d8ac6cf0bb43019d7e175930c3c0fa757564a486
 
 Package: com.truongvietg.dualsimchrome
 Name: TvG Dual SIM Chrome
-Version: 0.1.0
+Version: 0.2.0
 Architecture: iphoneos-arm64e
 Section: Tweaks
 Maintainer: TruongvietG <local@localhost>
 Depends: firmware (>= 16.0.3), firmware (<< 16.0.4)
-Description: Bản thử cho SpringBoard iOS 16.0.3 RootHide. Tô bạc xanh các vạch sóng di động. Không cài theme. Respring sau khi cài. Nếu gặp Safe Mode, gỡ riêng TvG Dual SIM Chrome và Respring.
-Filename: ./debs/TvGDualChrome_0.1.0_RootHide_iphoneos-arm64e.deb
-Size: 8150
-SHA256: 992c1c6f79dfca49753fefc903716d525d03faf25307af08af7c95fe47f1930e
+Description: Mẫu 06 GT cho SpringBoard iOS 16.0.3 RootHide. Ba đồng hồ theo thứ tự SIM trên, SIM dưới, Wi-Fi. Giữ nguyên pin. Không kèm theme. Cập nhật rồi Respring. Nếu gặp Safe Mode, gỡ riêng TvG Dual SIM Chrome.
+Filename: ./debs/TvGDualChrome_0.2.0_RootHide_iphoneos-arm64e.deb
+Size: 48696
+SHA256: 2e5eea24cb2ec909ef2f1d8019fb9298a6822fc5be0e23054ba293f2fae9733d
 
