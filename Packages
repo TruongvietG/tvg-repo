@@ -36,13 +36,13 @@ SHA256: d41fbaf26e6a32ca486f484b6a9e66310b2180c54b7cc02213977c3ee8ed7f8b
 
 Package: com.truongvietg.glacierjade.autocenter
 Name: Glacier-Jade Auto Center
-Version: 1.0.1
+Version: 1.0.2
 Architecture: iphoneos-arm64e
 Section: Tweaks
 Maintainer: TruongvietG <local@localhost>
 Depends: firmware (>= 16.0.3), firmware (<< 16.1), mobilesubstrate, com.bazik1337.panorama (= 1.0.1), com.truongvietg.glacierjade (= 1.0.2)
-Description: Bản thử RootHide chạy trong SpringBoard. Tự căn xe và kiểm tra chuyển động sau khi màn hình bật. Chọn Response → iOS 7 để xoay dịu hơn. Respring sau khi cài. Nếu vào Safe Mode, gỡ riêng Glacier-Jade Auto Center rồi Respring.
-Filename: ./debs/Glacier-Jade-Auto-Center-1.0.1.deb
-Size: 8758
-SHA256: b5473012beca0bbbc70d472da2189471f73a209e89da888788c0dfa714048d50
+Description: Bản thử RootHide chạy trong SpringBoard. Xử lý ảnh đứng khi khóa từ ứng dụng. Giữ tự căn xe và xoay 360°. Chọn Response → iOS 7 để xoay dịu hơn. Respring sau khi cài. Nếu vào Safe Mode, gỡ riêng Glacier-Jade Auto Center rồi Respring.
+Filename: ./debs/Glacier-Jade-Auto-Center-1.0.2.deb
+Size: 9844
+SHA256: 975935767a1d8e3dc15f28a73c501059cdf4620a1ac73460964ddbe5ce5c2ee3
 
