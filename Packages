@@ -46,3 +46,18 @@ Filename: ./debs/Glacier-Jade-Auto-Center-1.0.2.deb
 Size: 9844
 SHA256: 975935767a1d8e3dc15f28a73c501059cdf4620a1ac73460964ddbe5ce5c2ee3
 
+Package: com.truongvietg.midnightsilver
+Name: TvG Midnight Silver
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Section: Themes
+Priority: optional
+Maintainer: TruongvietG <local@localhost>
+Author: TruongvietG
+Installed-Size: 2210
+Description: 79 icon bạc nổi trên nền kính xanh đen cho SnowBoard.
+ Cài xong, chọn TvG Midnight Silver trong SnowBoard và áp dụng.
+Filename: ./debs/TvG-Midnight-Silver_1.0.0_RootHide_iphoneos-arm64e.deb
+Size: 2214808
+SHA256: fc0ee593ecdaebb8e14440b2e6b3bf90c6c1368e2d83f0477c413e4827fca70e
+
