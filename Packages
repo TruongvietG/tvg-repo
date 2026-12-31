@@ -64,16 +64,16 @@ SHA256: 717a9e2acd3ba86997fe4d995671440da892be1a3bbf8b4fabc920d478581131
 
 Package: vn.tvg.lichnhe
 Name: Lịch Nhẹ
-Version: 0.2.4
+Version: 0.2.5
 Architecture: iphoneos-arm64e
 Section: Utilities
 Maintainer: TvG
 Depends: firmware (>= 16.0.3), firmware (<< 17.0), uikittools, mobilesubstrate
 Installed-Size: 258
-Description: Bản thử Midnight Chrome. Giảm nháy thanh tên và chuyển động khi mở lịch. Giữ chọn ngày và về hôm nay. Respring sau khi nâng cấp. Nếu gặp Safe Mode, gỡ Lịch Nhẹ.
-Filename: ./debs/LichNhe_0.2.4_RootHide_iphoneos-arm64e.deb
-Size: 54696
-SHA256: 41e25a4b6a8c5d486029ca5b37326270cde412ef78f266803611268189e9f806
+Description: Bản thử Midnight Chrome. Đặt chiều cao từ lúc đo widget. Bỏ thao tác tự bấm mở rộng sau khi hiển thị. Giữ chọn ngày và về hôm nay. Respring sau khi nâng cấp. Nếu gặp Safe Mode, gỡ Lịch Nhẹ.
+Filename: ./debs/LichNhe_0.2.5_RootHide_iphoneos-arm64e.deb
+Size: 53306
+SHA256: 9e403adfb54b7b84844d6effab08045742f1c2a1d96e07ba9124f5a633ec13dd
 
 Package: vn.tvg.baloo10.snowboard
 Name: TVG Baloo 10 (SnowBoard)
