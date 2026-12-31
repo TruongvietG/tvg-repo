@@ -93,3 +93,20 @@ Filename: ./debs/TVG-Baloo-10-SnowBoard_1.0.2_iphoneos-arm64e.deb
 Size: 172532
 SHA256: b546289c8ba3c4d7b36227b677c7b20b42f288d923d55b244fe4c49171e9818e
 
+Package: com.truongvietg.atlanticchrome
+Name: TvG 06 Atlantic Chrome (Beta)
+Version: 0.1.0
+Architecture: iphoneos-arm64e
+Section: Themes
+Priority: optional
+Maintainer: TruongvietG <local@localhost>
+Author: TruongvietG
+Installed-Size: 47
+Depends: com.spark.snowboard, com.spark.snowboard.statusbar
+Description: Mẫu 06 bạc ánh xanh cho SnowBoard StatusBar Extension.
+ Bật TvG Atlantic Chrome cho sóng và Wi-Fi. Có thể bật thêm TvG Atlantic Chrome Battery.
+ Hỗ trợ hai SIM và hiển thị sạc cần kiểm tra trên thiết bị.
+Filename: ./debs/TvG-Atlantic-Chrome_0.1.0_RootHide_iphoneos-arm64e.deb
+Size: 29394
+SHA256: ea03a7b876d10a46d5e5dbd65cc87a77d97b21a62ee090586267dc6c8e32af0f
+
