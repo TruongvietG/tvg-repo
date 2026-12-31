@@ -77,19 +77,19 @@ SHA256: 41e25a4b6a8c5d486029ca5b37326270cde412ef78f266803611268189e9f806
 
 Package: vn.tvg.baloo10.snowboard
 Name: TVG Baloo 10 (SnowBoard)
-Version: 1.0.1
+Version: 1.0.2
 Architecture: iphoneos-arm64e
 Section: Fonts
 Priority: optional
 Maintainer: TruongvietG <local@localhost>
 Depends: firmware (>= 16.0), firmware (<< 17.0)
 Suggests: com.spark.snowboard, com.spark.snowboard.fonts
-Installed-Size: 360
+Installed-Size: 366
 Description: Mẫu 10 tiếng Việt cho SnowBoard trên iOS 16 Dopamine RootHide.
  Cần SnowBoard và SnowBoard Fonts Extension. Chọn Fonts → TVG Baloo 10.
- Bản thử sửa lỗi chữ chồng nhau bằng thang 2048 UPM. Chưa xác nhận trên iPhone.
+ Cỡ chữ 112% so với bản 1.0.1. Giữ thang 2048 UPM. Chưa thử trên iPhone.
  Dựa trên Baloo 2 của Ek Type (SIL OFL 1.1).
-Filename: ./debs/TVG-Baloo-10-SnowBoard_1.0.1_iphoneos-arm64e.deb
-Size: 167690
-SHA256: 9b2f2e4c4abf62de06b9ef98af794587c0a5dc3082cfb0fd9680357dc1c50ea1
+Filename: ./debs/TVG-Baloo-10-SnowBoard_1.0.2_iphoneos-arm64e.deb
+Size: 172532
+SHA256: b546289c8ba3c4d7b36227b677c7b20b42f288d923d55b244fe4c49171e9818e
 
