@@ -12,15 +12,15 @@ SHA256: 5d50bcabfac6fc5a670604d9cd60d8c9a1f806d2e75ef1ca8393ea586fcf598a
 
 Package: com.codex.vaultx
 Name: VaultX
-Version: 0.2.0
+Version: 0.2.1
 Architecture: iphoneos-arm64e
-Description: Giữ Album 3 giây và xác thực để quản lý nhóm VaultX trong Ảnh. Ẩn bản gốc bằng iOS. Các mục này vẫn thuộc album Bị ẩn của máy. Không tạo bản sao.
+Description: Sửa lỗi thoát Ảnh khi bấm +. Giữ Album 3 giây, xác thực, nhấn + để chọn ảnh hoặc video rồi xác nhận Ẩn. Mục vẫn thuộc album Bị ẩn của iOS.
 Maintainer: Codex
 Section: Tweaks
 Depends: firmware (>= 16.0.3), firmware (<< 16.1)
-Filename: ./debs/VaultX_0.2.0_RootHide_iphoneos-arm64e.deb
-Size: 40466
-SHA256: 9cac4822dc9d5ac0ca6d4d80baf857d7a9a692e7cd3016cfbc49705ecb0c10f0
+Filename: ./debs/VaultX_0.2.1_RootHide_iphoneos-arm64e.deb
+Size: 42940
+SHA256: 555ee93b208e5d4e5c6fab24d98a1f6699ca7f4f2128fdf14294ba9e34399abe
 
 Package: com.truongvietg.glacierjade
 Name: Glacier-Jade for Panorama (RootHide)
