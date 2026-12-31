@@ -113,15 +113,15 @@ SHA256: ae3bec6266e533c258b243a39971766ef49963ff6f346e845eb0bbe51a2fd089
 
 Package: com.codex.tvgcc
 Name: TvG Control Center - Silver Blue
-Version: 0.2.7
+Version: 0.2.8
 Architecture: iphoneos-arm64e
-Description: Native Control Center for RootHide iOS 16.0.3. Chrome GT dial, centered vinyl, adaptive output trim and rapid dismissal handling. Experimental. Respring after upgrade.
+Description: Native Control Center for RootHide iOS 16.0.3. Inset GT header, artist spacing, centered vinyl captions and lock screen media placement. Experimental. Respring after upgrade.
 Maintainer: Codex
 Section: Tweaks
 Depends: firmware (>= 16.0.3), firmware (<< 16.0.4)
-Filename: ./debs/TvGCC_0.2.7_RootHide_iphoneos-arm64e.deb
-Size: 1827574
-SHA256: a6008b014ca9224c4ca0290a00dfedc3a22b189845d7e8955ca0bd52ad2ddad5
+Filename: ./debs/TvGCC_0.2.8_RootHide_iphoneos-arm64e.deb
+Size: 1833270
+SHA256: ee9160b4cbc92d26481381a0ac0b6e2b6f9ff7f48355ddb70377831d577be8af
 
 Package: com.truongvietg.dualsimchrome
 Name: TvG Dual SIM Chrome
