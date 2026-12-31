@@ -12,15 +12,15 @@ SHA256: 5d50bcabfac6fc5a670604d9cd60d8c9a1f806d2e75ef1ca8393ea586fcf598a
 
 Package: com.codex.vaultx
 Name: VaultX
-Version: 0.3.2
+Version: 0.3.3
 Architecture: iphoneos-arm64e
-Description: Chọn nhiều ảnh, bỏ ẩn, xóa và khôi phục theo nhóm. Nút thùng rác khi xem ảnh. Xóa hẳn đứng trước Xóa. Ai mở được Ảnh cũng có thể đặt lại PIN khi giữ chữ VaultX 3 giây.
+Description: Nhấn Chọn rồi vuốt ngang để chọn hoặc bỏ chọn nhiều ảnh. Bấm Thêm để ẩn ngay, không hỏi lại. Ai mở được Ảnh cũng có thể đặt lại PIN khi giữ chữ VaultX 3 giây.
 Maintainer: Codex
 Section: Tweaks
 Depends: firmware (>= 16.0.3), firmware (<< 16.1)
-Filename: ./debs/VaultX_0.3.2_RootHide_iphoneos-arm64e.deb
-Size: 79418
-SHA256: 22f4db5b4e0df8310a5e8088ce303b545cfa500e24ce6e5cd5192026b1f4de4c
+Filename: ./debs/VaultX_0.3.3_RootHide_iphoneos-arm64e.deb
+Size: 84154
+SHA256: 3af02201fd71f9e0bd11430cf2a7964a75627e3da5761d4f4336d0eccf73409f
 
 Package: com.truongvietg.glacierjade
 Name: Glacier-Jade for Panorama (RootHide)
