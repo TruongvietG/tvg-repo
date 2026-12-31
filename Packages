@@ -110,3 +110,15 @@ Filename: ./debs/TvG-Atlantic-Chrome_0.1.0_RootHide_iphoneos-arm64e.deb
 Size: 29394
 SHA256: ea03a7b876d10a46d5e5dbd65cc87a77d97b21a62ee090586267dc6c8e32af0f
 
+Package: com.codex.tvgcc
+Name: TvG Control Center - Silver Blue
+Version: 0.1.0
+Architecture: iphoneos-arm64e
+Description: Maybach Silver Blue 06. Experimental SpringBoard overlay for RootHide iOS 16.0.3. Tap car for stock CC.
+Maintainer: Codex
+Section: Tweaks
+Depends: firmware (>= 16.0.3), firmware (<< 16.0.4)
+Filename: ./debs/TvGCC_0.1.0_RootHide_iphoneos-arm64e.deb
+Size: 3156788
+SHA256: ec5eaf9cb715e7f3c8655538f74240e5ad3916e4fc7062aa558d6896e17b824d
+
