@@ -24,13 +24,13 @@ SHA256: 555ee93b208e5d4e5c6fab24d98a1f6699ca7f4f2128fdf14294ba9e34399abe
 
 Package: com.truongvietg.glacierjade
 Name: Glacier-Jade for Panorama (RootHide)
-Version: 1.0.0
+Version: 1.0.1
 Architecture: iphoneos-arm64e
 Section: Wallpapers
 Maintainer: TruongvietG <local@localhost>
-Depends: com.bazik1337.panorama (= 1.0.1), diffutils, coreutils
-Description: Adds Glacier-Jade to the stock Panorama Wallpaper library. Remove before updating Panorama.
-Filename: ./debs/Glacier-Jade-RootHide-1.0.0.deb
-Size: 2052948
-SHA256: 711fa09a7bcd5027a15ec46188709bbeb76ec789a8c893e5d69e6605b6ef108e
+Depends: firmware (>= 16.0.3), firmware (<< 17.0), mobilesubstrate, com.bazik1337.panorama (= 1.0.1), diffutils, coreutils
+Description: Bản thử cho Panorama Wallpaper 1.0.1 RootHide. Mở Cài đặt → Panorama Wallpaper → Panoramas → Glacier-Jade ở góc trái. Chọn Dùng ảnh. Chỉ chạy trong Cài đặt.
+Filename: ./debs/Glacier-Jade-RootHide-1.0.1.deb
+Size: 4092766
+SHA256: f3fe7fcf0e5e7b730f0e7fa6085a0808210c046095a422e8add87d24bf1b4d09
 
