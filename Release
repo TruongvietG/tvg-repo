@@ -6,8 +6,8 @@ Codename: ios
 Architectures: iphoneos-arm64e
 Components: main
 Description: TvG Repo for RootHide
-Date: Thu, 31 Dec 2026 03:42:03 GMT
+Date: Thu, 31 Dec 2026 03:49:04 GMT
 SHA256:
- bb593542eba5d81ad096552822ea4719e40d0b79ae3f5c6b3c05ec769b057ffb 1068 Packages
- 8559ffc0545aad30a0464fc17ff4fec453e87c9195f006ec2ccc73e360a270e8 670 Packages.gz
- faf9eba93f76f80ccc5c50f9732db76a7a9f95864ce09687480ff4f31fb8ab56 753 Packages.bz2
+ f83c10bf8e801f8bffce0625f80b5f266a5f903e395aad32f8968e89d275ce6a 1561 Packages
+ 99cc37083956c376577146a545933c54e7bb7b2901f95ae00b182bfd5d73d14d 900 Packages.gz
+ 507e0c8b2e7466e83a638069acb890cb77620b3f76b528bad958373f32c263e7 1012 Packages.bz2

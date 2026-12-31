@@ -22,3 +22,15 @@ Filename: ./debs/VaultX_0.1.3_RootHide_iphoneos-arm64e.deb
 Size: 80052
 SHA256: 2f9e7f74b546dc8513fab21d508af82646787e230e929b047793241f69fd8729
 
+Package: com.truongvietg.glacierjade
+Name: Glacier-Jade for Panorama (RootHide)
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Section: Wallpapers
+Maintainer: TruongvietG <local@localhost>
+Depends: com.bazik1337.panorama (= 1.0.1), diffutils, coreutils
+Description: Adds Glacier-Jade to the stock Panorama Wallpaper library. Remove before updating Panorama.
+Filename: ./debs/Glacier-Jade-RootHide-1.0.0.deb
+Size: 2052948
+SHA256: 711fa09a7bcd5027a15ec46188709bbeb76ec789a8c893e5d69e6605b6ef108e
+
